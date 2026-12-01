@@ -1,0 +1,7 @@
+# Never commit secrets. Tokens live in Apps Script > Project Settings > Script Properties.
+.env
+*.env
+.clasp.json
+.clasprc.json
+creds*.json
+*.pdf
